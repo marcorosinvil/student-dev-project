@@ -1,0 +1,5 @@
+1. J’ai créé le dossier student-dev-project.
+2. J’ai initialisé Git avec la commande git init.
+3. J’ai créé le fichier index.html.
+4. J’ai ajouté une présentation personnelle et une liste de compétences.
+5. J’ai appris à utiliser Git et GitHub.
